@@ -1,4 +1,4 @@
-# Hi, I'm Mythili llllllllll
+# Hi, I'm Mythili lllllll
 
 ### Aspiring Software Engineer | Full Stack Developer | Generative AI Enthusiast
 
