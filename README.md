@@ -1,4 +1,4 @@
-# Hi, I'm Mythili lakshmipa
+# Hi, I'm Mythili lakshmi
 
 ### Aspiring Software Engineer | Full Stack Developer | Generative AI Enthusiast
 
